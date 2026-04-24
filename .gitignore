@@ -1,0 +1,10 @@
+node_modules
+client/node_modules
+server/node_modules
+client/dist
+database/state.json
+.env
+server/.env
+npm-debug.log*
+server/temp-runs/*
+!server/temp-runs/.gitkeep
